@@ -7,11 +7,16 @@
     */
 
     //Entrada
-
+    const tabuada = Number(prompt(`Qual número deseja calcular a tabuada?`));
+    let multiplicador = [1, 2, 3, 4, 5, 6, 7, 8, 9]
+    let tabuadaFinal = [];
 
     //Processamento
-
+    for (let num of multiplicador) {
+        let resultado = tabuada * num;
+        tabuadaFinal.push(resultado);
+    }
 
     //Saída
-    
+    document.write(`A tabuada do ${tabuada} é: ${tabuadaFinal.join(" - ")}.`);   
 </script>

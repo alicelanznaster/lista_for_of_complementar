@@ -8,11 +8,21 @@
     */
 
     //Entrada
-
-
+    let cores = ["Branco", "Azul", "Marrom", "Cinza", "Verde", "Amarelo", "Vermelho", "Preto"];
+    
+    let listaFinal = [];
+  
     //Processamento
+    for (let itens of cores) {
+        const corFavorita = prompt(`Você gosta da cor ${itens}? S - Sim, N - Não.`).toUpperCase().trim();
+        if (corFavorita === "S") {
+            listaFinal.push(itens);
+        }
+    }
 
+    let quantidade = listaFinal.length;
 
     //Saída
-
+    document.write(`A lista das suas cores preferidas é: ${listaFinal.join(" - ")}. <br> 
+    A quantidade de cores que você gosta é: ${quantidade}.`);
 </script>
