@@ -6,11 +6,24 @@
     */
 
     //Entrada
-
-
+    const palavra = prompt(`Informe uma palavra.`).toUpperCase().trim();
+    
+    let vogais = [];
+    let consoantes = []; 
+    let letras = Array.from(palavra)
+    
     //Processamento
+    for (let item of letras) {
+        if (item === "A" || item === "E" || item === "I" || item === "O" || item === "U") {
+            vogais.push(item);
+        } else {
+            consoantes.push(item);
+        }
+    }
 
+    let quantVogais = vogais.length;
+    let quantConsoantes = consoantes.length;
 
     //Saída
-
+    document.write(`A palavra "${palavra}" possui ${quantVogais} vogais e ${quantConsoantes} consoantes.`);
 </script>

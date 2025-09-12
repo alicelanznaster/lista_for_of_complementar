@@ -7,11 +7,20 @@
     */
 
     //Entrada
+    let bebidas = ["Cerveja", "Vinho", "Suco Natural", "Tequila", "Água", "Refrigerante", "Vodka"];
 
-
+    let semAlcool = [];
+    let comAlcool = [];
+    
     //Processamento
-
+    for (let item of bebidas) {
+        const alcool = prompt(`A bebida ${item} possui álcool? S-Sim, N-Não.`).toUpperCase().trim(); 
+        if (alcool === "N") {
+            semAlcool.push(item);
+        }
+    }
 
     //Saída
+    document.write(`As bebidas permitas para menores de 18 anos são: ${semAlcool.join(" - ")}.`);
 
 </script>
